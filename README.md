@@ -1,16 +1,42 @@
-## Hi there 👋
+Hi, I'm Amritsagar Mahapatra
 
-<!--
-**Amritsagar0/Amritsagar0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Enthusiast | VAPT Learner
 
-Here are some ideas to get you started:
+I am an MCA student passionate about:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Vulnerability Assessment & Penetration Testing
+- Web Application Security
+- API Security Testing
+- OWASP Top 10
+- Network Security
+
+Technical Skills
+
+Security Tools
+- Burp Suite
+- OWASP ZAP
+- Nmap
+- Wireshark
+- Postman
+
+Programming
+- Python
+- SQL
+
+Operating Systems
+- Kali Linux
+- Ubuntu
+- Windows
+
+Current Focus
+
+- Web Application Pentesting
+- API Security Testing
+- Bug Bounty Methodology
+- Security Automation using Python
+
+Contact
+
+- GitHub: https://github.com/Amritsagar0
+- LinkedIn: linkedin.com/in/amritsagarmahapatra
+- Email: 17amritsagar@gmail.com
